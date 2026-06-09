@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Agency</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <!--icon setup for tab-->
+    <link rel="icon" type="image/x-icon" href="./images/logo.jpg">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./images/logo.jpg" alt="" />
+        <h3>Wanderlust Travels</h3>
+      </div>
+
+      <input type="checkbox" id="check" />
+
+      <label for="check" class="icons">
+        <i class="fa-solid fa-bars" id="menuIcon"></i>
+        <i class="fa-solid fa-xmark" id="cancelIcon"></i>
+      </label>
+
+      <ul class="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destination">Destinations</a></li>
+        <li><a href="#package">Packages</a></li>
+        <li><a href="#review">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="Home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>EXPLORE THE WORLD</h1>
+
+          <p>Explore beautiful destinations and make unforgettable memories.</p>
+
+          <button>Book Now</button>
+        </div>
+
+        <div class="hero-image">
+          <img src="./images/banner.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DESTINATIONS ================= -->
+
+    <section id="destination" class="destination-section">
+      <h2>POPULAR DESTINATIONS</h2>
+
+      <div class="destinations">
+        <div class="destination-card">
+          <img src="./images/paris.jpg" />
+          <h3>Paris</h3>
+        </div>
+
+        <div class="destination-card">
+          <img src="./images/maldives.jpg" />
+          <h3>Maldives</h3>
+        </div>
+
+        <div class="destination-card">
+          <img src="./images/bali.jpg" />
+          <h3>Bali</h3>
+        </div>
+
+        <div class="destination-card">
+          <img src="./images/switzerland.jpg" />
+          <h3>Switzerland</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PACKAGES ================= -->
+
+    <section id="package" class="package-section">
+      <h2>TOUR PACKAGES</h2>
+
+      <div class="packages">
+        <div class="package-card">
+          <img src="./images/package1.jpg" />
+
+          <div class="package-info">
+            <h3>Adventure Escape</h3>
+
+            <p>
+              Experience thrilling activities, breathtaking landscapes, and
+              exciting outdoor adventures.
+            </p>
+
+            <div class="price-row">
+              <span>$599</span>
+              <a href="#" class="book-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="./images/package2.jpg" />
+
+          <div class="package-info">
+            <h3>Tropical Paradise</h3>
+
+            <p>
+              Enjoy crystal-clear beaches, luxury resorts, and unforgettable
+              island experiences.
+            </p>
+
+            <div class="price-row">
+              <span>$699</span>
+              <a href="#" class="book-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="./images/package3.jpg" />
+
+          <div class="package-info">
+            <h3>European Highlights</h3>
+
+            <p>
+              Visit iconic landmarks and immerse yourself in Europe's rich
+              culture.
+            </p>
+
+            <div class="price-row">
+              <span>$899</span>
+              <a href="#" class="book-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section id="review" class="review-section">
+      <h2>CUSTOMER REVIEWS</h2>
+
+      <div class="reviews">
+        <div class="review-card">
+          <div class="profile">
+            <img src="./images/user1.jpg" />
+
+            <div>
+              <h4>Michael Smith</h4>
+              ★★★★★
+            </div>
+          </div>
+
+          <p>"The best travel experience I've ever had."</p>
+        </div>
+
+        <div class="review-card">
+          <div class="profile">
+            <img src="./images/user2.jpg" />
+
+            <div>
+              <h4>Sophia Williams</h4>
+              ★★★★★
+            </div>
+          </div>
+
+          <p>"Professional staff and amazing destinations."</p>
+        </div>
+
+        <div class="review-card">
+          <div class="profile">
+            <img src="./images/user3.jpg" />
+
+            <div>
+              <h4>John Marker</h4>
+              ★★★★★
+            </div>
+          </div>
+
+          <p>"Everything exceeded our expectations."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact-section">
+      <h2>CONTACT US</h2>
+
+      <div class="contact-container">
+        <form>
+          <input type="text" placeholder="Your Name" />
+
+          <input type="email" placeholder="Your Email" />
+
+          <textarea rows="6" placeholder="Your Message"></textarea>
+
+          <button>Send Message</button>
+        </form>
+
+        <div class="contact-image">
+          <img src="./images/contact.jpg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>ABOUT US</h3>
+
+          <p>
+            Helping travelers explore beautiful destinations around the world.
+          </p>
+
+          <div class="social">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+          </div>
+        </div>
+
+        <div class="footer-box">
+          <h3>QUICK LINKS</h3>
+
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destination">Destinations</a></li>
+            <li><a href="#package">Packages</a></li>
+            <li><a href="#review">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>TOP DESTINATIONS</h3>
+
+          <ul>
+            <li>Paris</li>
+            <li>Bali</li>
+            <li>Maldives</li>
+            <li>Dubai</li>
+            <li>Switzerland</li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>NEWSLETTER</h3>
+
+          <input type="email" placeholder="Enter your email" />
+
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <div class="copyright">© 2026 Wanderlust Travel Agency. All rights reserved.</div>
+    </footer>
+  </body>
+</html>

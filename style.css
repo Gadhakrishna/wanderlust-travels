@@ -1,0 +1,522 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    background:white;
+    padding:20px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:relative;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+.logo h3{
+    font-style:italic;
+}
+
+.navLinks{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.navLinks a{
+    text-decoration:none;
+    color:rgb(80, 80, 80);
+    font-weight: 550;
+}
+.navLinks a:hover{
+    color:rgb(48, 10, 10);
+}
+
+#check{
+    display:none;
+}
+
+.icons{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+#cancelIcon{
+    display:none;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    padding:60px 5%;
+}
+
+.hero-content{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:20px;
+    color: rgb(48, 10, 10);
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.5;
+    margin-bottom:30px;
+}
+
+.hero-text button{
+    padding:15px 40px;
+    background:rgb(48, 10, 10);
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.hero-text button:hover{
+    background-color:rgb(207, 190, 173);
+    color:rgb(48, 10, 10);
+}
+
+.hero-image img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+/* ================= DESTINATIONS ================= */
+
+.destination-section{
+    width:90%;
+    margin:auto;
+}
+
+.destination-section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color: rgb(48, 10, 10);
+}
+
+.destinations{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.destination-card{
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.destination-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.destination-card h3{
+    text-align:center;
+    padding:15px;
+}
+
+/* ================= PACKAGES ================= */
+
+.package-section{
+    width:90%;
+    margin:100px auto;
+}
+
+.package-section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color: rgb(48, 10, 10);
+}
+
+.packages{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.package-card{
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.package-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.package-info{
+    padding:20px;
+}
+
+.package-info p{
+    margin:20px 0;
+    line-height:1.6;
+}
+
+.price-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.book-btn{
+    text-decoration:none;
+    padding:15px 40px;
+    background:rgb(48,10,10);
+    color:white;
+    border-radius:8px;
+    font-weight:600;
+    display:inline-block;
+}
+
+.book-btn:hover{
+    background-color:rgb(207,190,173);
+    color:rgb(48,10,10);
+}
+
+/* ================= REVIEWS ================= */
+
+.review-section{
+    width:90%;
+    margin:100px auto;
+}
+
+.review-section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color: rgb(48, 10, 10);
+}
+
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.review-card{
+    background:white;
+    padding:25px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.profile{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.profile img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* ================= CONTACT ================= */
+
+.contact-section{
+    width:90%;
+    margin:100px auto;
+}
+
+.contact-section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color: rgb(48, 10, 10);
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+input,
+textarea{
+    padding:15px;
+    border:1px solid lightgray;
+}
+
+form button{
+    width:200px;
+    padding:15px;
+    background:black;
+    color:white;
+    border:none;
+}
+
+.contact-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:white;
+    margin-top:100px;
+}
+
+.footer-container{
+    width:90%;
+    margin:auto;
+    padding:50px 0;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+}
+.footer-box h3{
+    margin-bottom: 20px;
+    color: rgb(48, 10, 10);
+}
+.footer-box ul{
+    list-style:none;
+}
+
+.footer-box ul li{
+    margin-bottom:20px;
+}
+
+.footer-box a{
+    text-decoration:none;
+    color:black;
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social i{
+    margin-right:15px;
+    color: rgb(48, 10, 10);
+}
+
+.footer-box input{
+    width:100%;
+    padding:12px;
+    margin:15px 0;
+}
+
+form button,
+.footer-box button{
+    padding:15px 40px;
+    background:rgb(48,10,10);
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+form button:hover,
+.footer-box button:hover{
+    background-color:rgb(207,190,173);
+    color:rgb(48,10,10);
+}
+.copyright{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid lightgray;
+    color: rgb(48, 10, 10);
+}
+
+/* ================= TABLET ================= */
+
+@media (min-width:768px) and (max-width:1199px){
+
+    .icons{
+        display:block;
+        font-size:28px;
+        cursor:pointer;
+    }
+
+    .navLinks{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        align-items:center;
+        display:none;
+        box-shadow:0 5px 10px rgba(0,0,0,.1);
+        padding:20px 0;
+    }
+
+    .navLinks li{
+        list-style:none;
+        margin:15px 0;
+    }
+
+    #check:checked ~ .navLinks{
+        display:flex;
+    }
+
+    #check:checked ~ .icons #menuIcon{
+        display:none;
+    }
+
+    #check:checked ~ .icons #cancelIcon{
+        display:block;
+    }
+
+    .hero-content{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .destinations{
+        grid-template-columns:repeat(4,1fr);
+        gap:15px;
+    }
+
+    .packages{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reviews{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width:767px){
+
+    .icons{
+        display:block;
+        font-size:28px;
+        cursor:pointer;
+    }
+
+    .navLinks{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+
+        max-height:0;
+        overflow:hidden;
+
+        gap:0;
+        padding:0;
+
+        transition:.4s;
+        box-shadow:0 5px 10px rgba(0,0,0,.1);
+    }
+
+    #check:checked ~ .navLinks{
+        max-height:300px;
+        padding:15px 0;
+    }
+
+    .navLinks li{
+        list-style:none;
+        margin:12px 0;   /* controls the gap */
+    }
+
+    #check:checked ~ .icons #menuIcon{
+        display:none;
+    }
+
+    #check:checked ~ .icons #cancelIcon{
+        display:block;
+    }
+
+    /* Hero */
+
+    .hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:35px;
+    }
+
+    .hero-text p{
+        font-size:18px;
+    }
+
+    /* Sections */
+
+    .destinations{
+        grid-template-columns:1fr;
+    }
+
+    .packages{
+        grid-template-columns:1fr;
+    }
+
+    .reviews{
+        grid-template-columns:1fr;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    form button{
+        margin:auto;
+    }
+}
